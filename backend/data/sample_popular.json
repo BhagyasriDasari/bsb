@@ -1,0 +1,9 @@
+﻿{
+  "page": 1,
+  "results": [
+    {"id": 1, "title": "Sample Movie One", "poster_path": "/path1.jpg", "backdrop_path": "/back1.jpg", "overview":"Sample overview 1", "release_date":"2020-01-01"},
+    {"id": 2, "title": "Sample Movie Two", "poster_path": "/path2.jpg", "backdrop_path": "/back2.jpg", "overview":"Sample overview 2", "release_date":"2021-05-12"}
+  ],
+  "total_pages": 1,
+  "total_results": 2
+}
